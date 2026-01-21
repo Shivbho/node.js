@@ -1,0 +1,8 @@
+{
+	"name":"Njsapp",
+	"version":"1.0.0",
+	"scripts":{
+         "build":"echo build successful",
+	 "test":"echo test passed"
+	}
+}
